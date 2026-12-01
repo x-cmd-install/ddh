@@ -1,0 +1,110 @@
+about:
+  description: "A fast duplicate file finder"
+  license: NOASSERTION
+  homepage: 
+  head: aac9046
+  archived: false
+  latestVersion: "0.13.0"
+  latestRelease: "0.13.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-01T19:13:56Z
+timeline:
+  created: 2018-01-03
+  lastCommit: 2022-11-13
+  lastVersion: 2022-11-13
+  lastRelease: 2022-11-13
+  lastPrerelease: 
+popularity:
+  star: 493
+  watcher: 8
+  fork: 17
+  release: 2
+  contributor: 7
+  pullRequest: 46
+  issue: 19
+language:
+  Rust: 25480
+totalBytes: 25480
+recent:
+  last30d:
+    since: 2026-11-01
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-10-02
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-09-02
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-06-04
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2025-12-06
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2024-12-11
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+total:
+  release: 2
+  mergedPR: 43
+  openPR: 0
+  closedIssue: 18
+  openIssue: 1
+  commit: 427
+---
+path: /home/runner/.x-repo/github.com/darakian/ddh
+collectedAt: 2026-12-01T19:14:03Z
+loc:
+  Rust:
+    code: 605
+    comments: 4
+    blanks: 33
+    files: 4
+  Toml:
+    code: 22
+    comments: 0
+    blanks: 2
+    files: 1
+  Markdown:
+    code: 0
+    comments: 47
+    blanks: 10
+    files: 1
+total:
+  code: 632
+  comments: 151
+  blanks: 59
+  files: 6
+---
+<html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> </body> </html>
+---
