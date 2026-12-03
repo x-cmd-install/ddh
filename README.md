@@ -22,6 +22,16 @@ Total: **627** lines of code across **6** files in the top 5 languages.
 | Toml | 22 | 0 | 2 | 1 |
 | Markdown | 0 | 47 | 10 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **3 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (3/10) — Found 4/12 approved changesets -- score normalized to 3
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/darakian/ddh>
@@ -45,12 +55,12 @@ Total: **627** lines of code across **6** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-13 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -71,4 +81,4 @@ Install metadata for ddh lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:14:12Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:30:17Z._
